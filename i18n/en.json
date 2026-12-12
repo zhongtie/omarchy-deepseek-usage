@@ -1,0 +1,23 @@
+{
+  "title": "DeepSeek usage",
+  "period7": "Last 7 days",
+  "period30": "Last 30 days",
+  "summary": "%1 requests · %2 tokens",
+  "balance": "Balance",
+  "daily": "Day by day",
+  "note": "Read from the platform usage page's own endpoints every 10 minutes. Not an official API.",
+  "updated": "Updated %1",
+  "refreshing": "Refreshing…",
+  "never": "Not fetched yet",
+  "tooltip": "DeepSeek usage · last 7 days %1",
+  "tooltip.setup": "DeepSeek usage: save your platform token",
+  "tooltip.problem": "DeepSeek usage: %1",
+  "hint": "Log in at platform.deepseek.com, run JSON.parse(localStorage.userToken).value in the browser console, and save the result to %1 with permissions 600.",
+  "error.no-token": "No token yet. Save your platform token to %1.",
+  "error.bad-token": "The token file holds characters a token cannot contain. Save the raw token value.",
+  "error.expired": "The token is expired or invalid. Copy a fresh one into %1.",
+  "error.blocked": "The platform refused the request. Try again later.",
+  "error.rate-limited": "Too many requests. Try again in a minute.",
+  "error.network": "Cannot reach platform.deepseek.com.",
+  "error.failed": "Could not read usage."
+}

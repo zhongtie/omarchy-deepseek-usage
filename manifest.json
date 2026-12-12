@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "zjm.deepseek-usage",
+  "name": "DeepSeek usage",
+  "version": "1.0.0",
+  "author": "zjm",
+  "description": "DeepSeek platform spend, tokens, and balance for the last 7 and 30 days",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "DeepSeek usage",
+    "description": "Last 7 days of DeepSeek spend in the bar, with 7 and 30 day totals on click.",
+    "category": "AI",
+    "aliases": ["deepseek-usage", "deepseek"],
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

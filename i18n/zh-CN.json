@@ -1,0 +1,23 @@
+{
+  "title": "DeepSeek 用量",
+  "period7": "最近 7 日",
+  "period30": "最近 30 日",
+  "summary": "%1 次请求 · %2 tokens",
+  "balance": "余额",
+  "daily": "每日明细",
+  "note": "数据来自平台用量页自身的接口，每 10 分钟刷新一次，不是公开 API。",
+  "updated": "更新于 %1",
+  "refreshing": "刷新中…",
+  "never": "尚未获取",
+  "tooltip": "DeepSeek 用量 · 最近 7 日 %1",
+  "tooltip.setup": "DeepSeek 用量：请先保存平台 token",
+  "tooltip.problem": "DeepSeek 用量：%1",
+  "hint": "登录 platform.deepseek.com，在浏览器控制台执行 JSON.parse(localStorage.userToken).value，将结果保存到 %1，文件权限设为 600。",
+  "error.no-token": "尚未配置 token。请把平台 token 保存到 %1。",
+  "error.bad-token": "token 文件中含 token 不可能包含的字符，请只保存 token 原文。",
+  "error.expired": "token 已过期或无效，请把新的 token 写入 %1。",
+  "error.blocked": "平台拒绝了这次请求，请稍后再试。",
+  "error.rate-limited": "请求过于频繁，请一分钟后再试。",
+  "error.network": "无法连接 platform.deepseek.com。",
+  "error.failed": "读取用量失败。"
+}
