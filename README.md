@@ -15,7 +15,7 @@ balance, and a day-by-day breakdown for the past week.
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/OWNER/omarchy-deepseek-usage.git --enable
+omarchy plugin add https://github.com/<你的用户名>/omarchy-deepseek-usage.git --enable
 ```
 
 The `--enable` flag asks where to put the widget on the bar; right is the
